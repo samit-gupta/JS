@@ -1,0 +1,46 @@
+//Number
+let score="33"
+
+let valueInNumber=Number(score)
+console.log(typeof valueInNumber);
+console.log(valueInNumber);
+
+/*
+"33"=>33
+"33abc"=>NaN
+"Samit"=>NaN
+true=>1;flase=>0
+*/
+
+//Boolean
+
+let isLoggedIn="samit"
+
+let booleanIsLoggedIn=Boolean(isLoggedIn)
+console.log(booleanIsLoggedIn);
+console.log(typeof booleanIsLoggedIn);
+
+/*
+1=>true;0=>flase
+""=>flase
+"samit"=>true
+null=>flase
+undefined=>false
+*/
+
+//String
+
+let somenumber=33
+
+let stringnumber= String(somenumber)
+console.log(stringnumber);
+console.log(typeof stringnumber);
+
+/*
+33=>"33"
+true=>"true"
+false=>"false"
+null=>"null"
+undefined=>"undefined"
+NaN=>"NaN"
+*/
