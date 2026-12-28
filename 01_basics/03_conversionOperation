@@ -44,3 +44,39 @@ null=>"null"
 undefined=>"undefined"
 NaN=>"NaN"
 */
+
+
+
+// ***************Operations************
+
+let value=3
+let negvalue=-value
+console.log(negvalue);
+
+
+// console.log(2+2);
+// console.log(2-2);
+// console.log(2*2);
+// console.log(2**3);
+// console.log(2/3);
+// console.log(2%3);
+
+let str1="hello"
+let str2=" samit"
+console.log(str1+str2);
+
+
+// console.log("1" + 2);
+// console.log(1 + "2");
+// console.log("1" + 2 + 2);// starts with string so string operation
+// console.log(1 + 2 + "2"); starts with nu,ber so first addition 
+
+// console.log( (3 + 4) * 5 % 3);// should be written in proper readable manner
+
+// console.log(+true);// converts into number
+// console.log(+"");
+
+
+let gameCounter = 100
+++gameCounter; // prefix operator
+console.log(gameCounter);
